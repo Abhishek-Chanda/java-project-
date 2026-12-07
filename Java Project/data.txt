@@ -1,0 +1,2 @@
+Income,100000.0,income
+Expense,5000.0,expense
